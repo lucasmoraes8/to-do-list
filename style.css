@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, Helvetica, sans-serif; /* fonte da pagina */
+    background-color: rgb(0, 0, 0);
+    margin: 0 auto; /* remove a margem padrao */
+    padding: 20px;
+    max-width: 500px;
+    margin: 0 auto; /* centraliza o conteudo na pagina */
+    color: #eeeeee; /* cor do texto */
+}
+h1 {
+    color: #02008a;
+    font-size: 40px;
+    text-align: center;
+}
+input[type="text"] {
+    padding: 5px; /* espaçamento interno */
+    height: 40px; /* altura automática */
+    width: 71%; /* largura do campo */
+    border: 1px solid #02008a; /* borda do campo */  
+    border-radius: 4px; /* borda arredondada */
+    text-align: center; /* texto centralizado */
+    background-color: #333; /* cor de fundo do campo */
+    color: #eeeeee; /* cor do texto */
+    outline: none; /* remove a borda azul ao focar */
+}
+
+button {
+    border: #00008b; /* cor da borda */
+    height: 50px; /* altura do botao */
+    background-color: #00008b; /* cor de fundo do botao */
+    color: #fff; /* cor do texto */
+    cursor: pointer; /* cursor de mãozinha ao passar o mouse */
+    border-radius: 4px; /* borda arredondada */ 
+    width: 25.5%; /* largura do botao */
+}
+button:hover {
+    background-color: #0000cd; /* cor de fundo ao passar o mouse */
+}   
+button:active {
+    background-color: #00008b; /* cor de fundo ao clicar */
+}
+ul {
+    list-style-type: none; /* remove os marcadores da lista */
+    padding: 0; /* remove o espaçamento interno */
+}
+li {
+    background-color: #020083; /* cor de fundo do item da lista */
+    padding: 10px; /* espaçamento interno */
+    margin-top: 10px; /* espaçamento entre os itens */
+    color: #eeeeee;
+    font-weight: bold; /* texto em negrito */
+
+
+    display: flex; /* exibe os itens em linha */
+    justify-content: space-between; /* espaça os itens igualmente */
+    align-items: center; /* alinha os itens ao centro */
+}
+
+span {
+    cursor: pointer; /* cursor de mãozinha ao passar o mouse */
+}
